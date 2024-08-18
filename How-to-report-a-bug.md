@@ -1,0 +1,1 @@
+# วิธีรายงานบัคภายในเกม The story of lad in village
